@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>forrr babyyy</title>
+
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background: #ffb6c1;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    h1 {
+      margin-top: 80px;
+    }
+
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+    }
+
+    #yes {
+      position: absolute;
+      left: 40%;
+      top: 60%;
+      background: lightgreen;
+    }
+
+    #no {
+      position: absolute;
+      left: 55%;
+      top: 60%;
+      background: lightcoral;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>babyyyy , chrisss</h1>
+<p>I made this just for you and help off a silly robot :)</p>
+
+<button onclick="startGame()">Click me 💖</button>
+
+<div id="game" style="display:none;">
+  <h1>I loveee youuuu wayyyy moreeeeee ❤️</h1>
+
+  <button id="yes" onclick="yesClicked()">Agree 💖</button>
+  <button id="no" onmouseenter="moveButton()">Dont Agree 😭</button>
+</div>
+
+<p id="result"></p>
+
+<script>
+function startGame() {
+  document.getElementById("game").style.display = "block";
+}
+
+function yesClicked() {
+  document.getElementById("result").innerHTML =
+    "good girll ;)";
+}
+
+function moveButton() {
+  let button = document.getElementById("no");
+
+  let x = Math.random() * (window.innerWidth - 100);
+  let y = Math.random() * (window.innerHeight - 50);
+
+  button.style.left = x + "px";
+  button.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
